@@ -1,1 +1,3 @@
-Welcome to the Engine wiki!
+# Welcome to the Engine wiki!
+
+Here you can view documentation on all functions. If you are ever unsure of how to use a file or function, check the wiki first!

@@ -13,7 +13,7 @@ The nice thing about .ini files is that they allow us to transfer data (variable
 
 ### 4. If you would like to **READ** a file (which is not a _map_):
 
-Set your variable equal to INIParser::readValue< string >( **EXAMPLE**.value ). If your file could not be loaded, readValue will return NULL.
+Set your variable equal to INIParser::readValue< string >( EXAMPLE.value ). If your file could not be loaded, readValue will return NULL.
 
 **EXAMPLE**:
 

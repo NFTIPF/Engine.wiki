@@ -1,6 +1,5 @@
-[Home](https://github.com/Zach-Kauffman/Engine/wiki)
-
-[INIParser](https://github.com/Zach-Kauffman/Engine/wiki/INIParser)
+* [Home](https://github.com/Zach-Kauffman/Engine/wiki)
+* [INIParser](https://github.com/Zach-Kauffman/Engine/wiki/INIParser)
 * [Purpose](https://github.com/Zach-Kauffman/Engine/wiki/INIParser#what-is-the-purpose-of-iniparser)
 
 * [How to Use](https://github.com/Zach-Kauffman/Engine/wiki/INIParser#how-do-i-use-iniparser)

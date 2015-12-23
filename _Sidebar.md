@@ -15,3 +15,7 @@
  * [Write Map](https://github.com/Zach-Kauffman/Engine/wiki/INIParser#if-you-would-like-to-write-to-a-map)
  
  * [Read a Vector](https://github.com/Zach-Kauffman/Engine/wiki/INIParser#if-you-would-like-to-read-a-vector)
+
+[NameSearchable](https://github.com/Zach-Kauffman/Engine/wiki/Name-Searchable)
+
+[ResourceManager](https://github.com/Zach-Kauffman/Engine/wiki/Resource-Manager)

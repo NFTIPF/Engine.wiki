@@ -13,7 +13,7 @@ Here is how you make a thread:
 
 Example:
 
-class MyClass
+`class MyClass
 {
   public:
   doSomething(arg1, arg2);
@@ -29,5 +29,5 @@ int main()
    */
    tgroup.joinAll();
 }
-
+`
 There is another issue with threads. Well, actually, THE issue; you can't access the same data from two threads simultaneously. To do this, you have to use a boost::mutex lock (this will be updated as we learn more about locking)
